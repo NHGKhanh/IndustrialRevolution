@@ -1,0 +1,73 @@
+
+type: GenericCrafter
+name: Scrap Smelter
+description: Recycles scrap into iron ingots and molten metallic slag.
+
+category: crafting
+size: 2
+health: 250
+
+requirements: [
+    copper/50
+    lead/50
+]
+
+hasPower: true
+hasItems: true
+hasLiquids: true
+
+itemCapacity: 20
+liquidCapacity: 60
+
+dumpExtraLiquid: true
+
+buildTime: 150
+craftTime: 30
+
+consumes: {
+    power: 0.5
+    items: [
+        scrap/3
+    ]
+}
+
+outputItems: [
+    iron/1
+]
+
+
+research: {
+    parent: silicon-smelter
+    requirements: [
+        copper/2000
+        lead/1500
+        silicon/900
+        graphite/600
+    ]
+}
+
+drawer: {
+    type: DrawMulti
+    drawers: [
+        {
+            type: DrawRegion
+            suffix: -bottom
+        }
+        DrawDefault
+        {
+            type: DrawGlowRegion
+            suffix: -glow
+            color: ffffff
+            alpha: 1
+            glowIntensity: 0
+            glowScale: 6
+        }
+        {
+            type: DrawRegion
+            suffix: -rotator
+            rotateSpeed: 3
+            spinSprite: true
+            layer: 31.5
+        }
+    ]
+}

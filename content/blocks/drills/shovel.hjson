@@ -1,0 +1,47 @@
+type: Drill
+name: Shovel
+description: A specialized high-speed drill designed exclusively for sand extraction.
+
+category: production
+
+size: 3
+health: 240
+
+requirements: [
+    titanium/80
+    copper/80
+    lead/130
+]
+
+tier: 0
+drillTime: 45
+liquidBoostIntensity: 1
+
+hasPower: true
+hasLiquids: false
+itemCapacity: 10
+
+consumes: {
+    power: 2.5
+}
+
+research: {
+    parent: pneumatic-drill
+}
+
+drawer: {
+    type: DrawMulti
+    drawers: [
+        DrawDefault
+        {
+            type: DrawRegion
+            suffix: -rotator
+            rotateSpeed: 3
+            spinSprite: true
+        }
+        {
+            type: DrawRegion
+            suffix: -top
+        }
+    ]
+}

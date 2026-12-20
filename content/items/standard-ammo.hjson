@@ -1,0 +1,7 @@
+type: Item
+name: Standard Ammo
+description: Standard ammunition manufactured from copper, lead and blast compound.
+
+cost: 1
+healthScaling: 1
+research: blast-compound

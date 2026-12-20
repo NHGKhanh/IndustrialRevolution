@@ -1,0 +1,58 @@
+type: ConsumeGenerator
+name: Oil Power Plant
+description: Burns crude oil to generate power.
+category: power
+
+size: 2
+health: 160
+
+requirements: [
+    copper/35
+    lead/40
+    silicon/30
+    graphite/40
+]
+
+hasLiquids: true
+liquidCapacity: 60
+powerProduction: 5.5
+warmupSpeed: 0.02
+
+consumes: {
+    liquid: oil/0.1
+}
+
+drawer: {
+    type: DrawMulti
+    drawers: [
+        {
+            type: DrawRegion
+            suffix: -bottom
+        }
+        {
+            type: DrawLiquidRegion
+            suffix: -liquid
+            drawLiquid: oil
+            alpha: 4
+        }
+        DrawDefault
+        {
+            type: DrawRegion
+            suffix: -rotator
+            rotateSpeed: 4
+            spinSprite: true
+        }
+        {
+            type: DrawGlowRegion
+            suffix: -glow
+            color: FF5722
+            alpha: 1
+            glowIntensity: 0.6
+            glowScale: 6
+        }
+    ]
+}
+
+research: {
+    parent: steam-generator
+}

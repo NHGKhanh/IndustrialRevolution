@@ -1,0 +1,53 @@
+type: GenericCrafter
+name: Titanferro Synthesizer
+description: Synthesizes titanferro from titanium and steel.
+category: crafting
+size: 3
+health: 600
+requirements: [
+    titanium/150
+    steel/100
+    silicon/80
+    metaglass/50
+]
+research: {
+    parent: steel-smelter
+    requirements: [
+        titanium/15000
+        steel/10000
+        silicon/8000
+        graphite/6000
+        metaglass/4000
+    ]
+}
+buildTime: 360
+hasPower: true
+hasItems: true
+itemCapacity: 20
+craftTime: 90
+consumes: {
+    power: 8
+    items: [
+        titanium/3
+        steel/3
+    ]
+}
+outputItem: titanferro/2
+drawer: {
+    type: DrawMulti
+    drawers: [
+        {
+            type: DrawRegion
+            suffix: -bottom
+        }
+        DrawDefault
+        {
+            type: DrawGlowRegion
+            suffix: -glow
+            blending: normal
+            color: ffffff
+            alpha: 1
+            glowIntensity: 0.9
+        }
+    ]
+}

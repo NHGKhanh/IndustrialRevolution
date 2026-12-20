@@ -1,0 +1,30 @@
+apply plugin: "java"
+sourceSets.main.java.srcDirs = ["src"]
+
+repositories{
+    mavenCentral()
+    ivy{
+        url = 'https://github.com/'
+        patternLayout{ artifact '/[organisation]/[module]/releases/download/[revision]/dependencies.jar' }
+        metadataSources{ artifact() }
+    }
+}
+
+dependencies{ compileOnly "Anuken:Mindustry:v160" }
+
+tasks.withType(JavaCompile).configureEach{
+    targetCompatibility = 17
+    sourceCompatibility = JavaVersion.VERSION_17
+    options.encoding = 'UTF-8'
+}
+
+jar{
+    archiveFileName = "${project.name}.jar"
+    from(projectDir){
+        include "mod.hjson"
+        include "content/**"
+        include "sprites/**"
+        include "sounds/**"
+        include "bundles/**"
+    }
+}

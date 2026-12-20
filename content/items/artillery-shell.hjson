@@ -1,0 +1,7 @@
+type: Item
+name: Artillery Shell
+description: A high-caliber artillery shell designed for heavy artillery weapons.
+
+cost: 1
+healthScaling: 1
+research: depleted-uranium-ammo

@@ -1,0 +1,52 @@
+type: AttributeCrafter
+name: Advance Cultivator
+description: Much better than the standard cultivator.
+category: production
+
+attribute: spores
+size: 3
+health: 300
+buildTime: 90
+itemCapacity: 36
+liquidCapacity: 72
+craftTime: 60
+requirements: [
+    titanium/50
+    silicon/20
+    metaglass/10
+    copper/20
+]
+hasPower: true
+hasLiquids: true
+consumes: {
+    power: 3
+    liquid: water/0.6
+}
+outputItem:     spore-pod/6
+
+research: {
+    parent: cultivator
+    requirements: [
+        titanium/1000
+        silicon/500
+        metaglass/250
+        copper/500
+    ]
+}
+drawer: {
+    type: DrawMulti
+    drawers: [
+        {
+            type: DrawRegion
+            suffix: "-bottom"
+        }
+        {
+            type: DrawCultivator
+            plantColor: "8A2BE2"
+            plantColorLight: "BA75FF"
+        }
+        {
+            type: DrawDefault
+        }
+    ]
+}

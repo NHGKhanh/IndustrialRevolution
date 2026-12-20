@@ -1,0 +1,63 @@
+type: GenericCrafter
+name: Pyratite Synthesizer
+description: Produces pyratite from coal and metallic slag.
+
+category: crafting
+
+size: 2
+health: 160
+buildTime: 240
+
+requirements: [
+    lead/45
+    titanium/30
+    copper/30
+]
+
+hasPower: true
+hasItems: true
+hasLiquids: true
+
+itemCapacity: 10
+liquidCapacity: 60
+
+craftTime: 120
+
+consumes: {
+    power: 5
+    items: [
+        coal/1
+    ]
+    liquid: slag/0.1
+}
+
+outputItems: [
+    pyratite/1
+]
+research: {
+    parent: pyratite-mixer
+    requirements: [
+        lead/1350
+        titanium/900
+        copper/900
+    ]
+}
+
+drawer: {
+    type: DrawMulti
+    drawers: [
+        {
+            type: DrawRegion
+            suffix: -bottom
+        }
+        DrawDefault
+        {
+            type: DrawGlowRegion
+            suffix: -glow
+            color: FFFF35
+            alpha: 1
+            glowIntensity: 0.9
+            glowScale: 6
+        }
+    ]
+}

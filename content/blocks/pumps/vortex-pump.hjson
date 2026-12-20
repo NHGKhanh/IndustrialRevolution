@@ -1,0 +1,50 @@
+type: Pump
+name: Vortex Pump
+description: A heavy-duty industrial pump capable of extracting large amounts of liquid.
+
+category: liquid
+
+size: 4
+health: 900
+
+requirements: [
+    metaglass/300
+    silicon/200
+    plastanium/130
+    steel/90
+    titanium/150
+]
+
+hasPower: true
+hasLiquids: true
+
+liquidCapacity: 700
+
+pumpAmount: 0.3645833
+
+consumes: {
+    power: 8
+}
+research: {
+    parent: impulse-pump  
+    requirements: [
+        copper/10000
+        lead/10000
+        iron/16000
+        steel/15000
+    ]
+}
+
+drawer: {
+    type: DrawMulti
+    drawers: [
+        DrawDefault
+        DrawPumpLiquid
+        {
+            type: DrawRegion
+            suffix: -rotator
+            rotateSpeed: 360
+            spinSprite: true
+        }
+    ]
+}

@@ -1,0 +1,27 @@
+type: LiquidRouter
+name: Pressurized Reservoir
+description: A reinforced high-capacity reservoir designed for industrial liquid storage.
+
+category: liquid
+
+size: 4
+health: 1565
+
+requirements: [
+    metaglass/105
+    titanium/90
+]
+
+liquidCapacity: 4630
+
+underBullets: true
+
+research: {
+    parent: liquid-tank   
+    requirements: [
+        copper/10000
+        lead/10000
+        iron/8000
+        steel/7500
+    ]
+}

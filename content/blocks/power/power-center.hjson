@@ -1,0 +1,26 @@
+type: PowerNode
+name: Power Center
+description: A power center for distributing electricity to far away locations. More conennections can be made to the power center than a large power node.
+category: power
+size: 2
+health: 500
+buildTime: 300
+requirements: [
+    copper/100
+    lead/100
+    titanium/50
+    titanferro/25
+]
+research: {
+    parent: surge-tower
+    requirements: [
+        copper/2000
+        lead/1500
+        titanium/900
+        titanferro/600
+    ]
+}
+maxNodes: 40
+laserRange: 50
+laserColor1: "84f4ff"
+laserColor2: "00a6ff"

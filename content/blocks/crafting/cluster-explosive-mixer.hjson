@@ -1,0 +1,63 @@
+type: GenericCrafter
+name: Cluster Explosive Mixer
+description: Mixes pyratite and blast compound to produce cluster explosive.
+
+category: crafting
+size: 2
+health: 300
+
+requirements: [
+    copper/80
+    lead/60
+    graphite/40
+    steel/40
+    titanium/30
+]
+
+hasPower: true
+hasItems: true
+
+itemCapacity: 10
+
+buildTime: 240
+craftTime: 90
+
+consumes: {
+    power: 2
+    items: [
+        pyratite/2
+        blast-compound/2
+    ]
+}
+
+outputItems: [
+    cluster-explosive/3
+]
+
+research: {
+    parent: blast-mixer
+    requirements: [
+        copper/3000
+        lead/2500
+        graphite/3500
+    ]
+}
+
+drawer: {
+    type: DrawMulti
+    drawers: [
+        {
+            type: DrawRegion
+            suffix: -bottom
+        }
+        DrawDefault
+        {
+            type: DrawGlowRegion
+            suffix: -glow
+            color: FF2929
+            alpha: 1
+            glowIntensity: 0.9
+            glowScale: 6
+        }
+    ]
+}

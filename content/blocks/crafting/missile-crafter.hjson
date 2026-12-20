@@ -1,0 +1,56 @@
+type: GenericCrafter
+name: Missile Crafter
+description: Manufactures missiles using advanced industrial materials.
+category: crafting
+size: 3
+health: 1300
+requirements: [
+    plastanium/100
+    titanium/100
+    silicon/50
+    metaglass/50
+]
+hasPower: true
+hasItems: true
+itemCapacity: 20
+buildTime: 600
+craftTime: 90
+consumes: {
+    power: 10
+    items: [
+        plastanium/5
+        blast-compound/5
+        silicon/3
+        metaglass/3
+    ]
+}
+outputItems: [
+    missile/3
+]
+research: {
+    parent: he-ammo-factory
+    requirements: [
+        plastanium/1000
+        titanium/1000
+        silicon/500
+        metaglass/500
+    ]
+}
+drawer: {
+    type: DrawMulti
+    drawers: [
+        {
+            type: DrawRegion
+            suffix: -bottom
+        }
+        DrawDefault
+        {
+            type: DrawGlowRegion
+            suffix: -glow
+            color: ffffff
+            alpha: 1
+            glowIntensity: 1.5
+            glowScale: 6
+        }
+    ]
+}

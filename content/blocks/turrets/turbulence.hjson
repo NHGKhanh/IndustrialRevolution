@@ -1,0 +1,97 @@
+name: Turbulence
+description: High capacity liquid turret.
+type: LiquidTurret
+category: turret
+size: 3
+health: 1900
+buildTime: 540
+
+requirements: [
+"metaglass/130"
+"thorium/90"
+"industrial-revolution-steel/70"
+"titanium/150"
+]
+
+range: 300
+reload: 3
+inaccuracy: 2
+
+targetAir: true
+targetGround: true
+
+liquidCapacity: 100
+
+consumes: {
+    power: 1
+}
+
+shootEffect: shootLiquid
+shootSound: loopSpray
+shoot: {
+    type: ShootHelix
+    scl: 3
+    mag: 1
+    offset: 2
+    shots: 1
+}
+ammoTypes: {
+  water: {
+    type: LiquidBulletType
+    liquid: water
+    damage: 0.4
+    knockback: 0.56
+    speed: 5
+    lifetime: 60
+    status: wet
+    statusDuration: 240
+    pierce: true
+    pierceCap: 4
+  }
+
+  slag: {
+    type: LiquidBulletType
+    liquid: slag
+    damage: 7
+    knockback: 0.43
+    speed: 5
+    lifetime: 60
+    status: melting
+    statusDuration: 240
+    pierce: true
+    pierceCap: 4
+  }
+
+  oil: {
+    type: LiquidBulletType
+    liquid: oil
+    damage: 0.5
+    knockback: 0.32
+    speed: 5
+    lifetime: 60
+    status: tarred
+    statusDuration: 240
+    pierce: true
+    pierceCap: 4
+  }
+
+  cryofluid: {
+    type: LiquidBulletType
+    liquid: cryofluid
+    damage: 0.5
+    knockback: 0.43
+    speed: 5
+    lifetime: 60
+    status: freezing
+    statusDuration: 240
+    pierce: true
+    pierceCap: 4
+  }
+}
+
+research: tsunami
+
+drawer: {
+    type: industrial.revolution.content.draw.DrawTurretLiquidUnder
+    liquidOnTop: true
+}

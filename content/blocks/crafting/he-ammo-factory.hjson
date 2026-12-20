@@ -1,0 +1,70 @@
+
+type: GenericCrafter
+name: HE Ammunition Factory
+description: Manufactures high-explosive ammunition using blast compounds and cluster explosives.
+
+category: crafting
+size: 3
+health: 750
+
+requirements: [
+    copper/120
+    lead/90
+    graphite/60
+]
+
+hasPower: true
+hasItems: true
+
+itemCapacity: 20
+buildTime: 480
+craftTime: 90
+
+consumes: {
+    power: 5
+    items: [
+        copper/1
+        lead/1  
+        cluster-explosive/1
+    ]
+}
+
+outputItems: [
+    he-ammo/5
+]
+
+research: {
+    parent: standard-ammo-factory
+    requirements: [
+        copper/500
+        lead/250
+        graphite/500
+    ]
+}
+research: {
+    parent: standard-ammo-factory   
+    requirements: [
+        copper/4500
+        lead/3000
+        iron/4000
+        steel/2000
+    ]
+}
+drawer: {
+    type: DrawMulti
+    drawers: [
+        {
+            type: DrawRegion
+            suffix: -bottom
+        }
+        DrawDefault
+        {
+            type: DrawGlowRegion
+            suffix: -glow
+            color: FFB347
+            alpha: 1
+            glowIntensity: 1.2
+            glowScale: 6
+        }
+    ]
+}

@@ -1,0 +1,60 @@
+type: GenericCrafter
+name: Nuclear Transmutator
+description: Converts thorium into depleted uranium through nuclear processing.
+
+category: crafting
+size: 3
+health: 600
+
+requirements: [
+    titanium/150
+    thorium/100
+    silicon/100
+    metaglass/80
+    steel/150
+    titanferro/100
+]
+
+hasPower: true
+hasItems: true
+
+itemCapacity: 20
+buildTime: 300
+craftTime: 90
+
+consumes: {
+    power: 6.666667
+    items: [
+        thorium/4
+    ]
+}
+
+outputItem: uranium/1
+
+research: {
+    parent: phase-weaver
+    requirements: [
+        thorium/15000
+        silicon/12000
+        titanium/10000
+    ]
+}
+
+drawer: {
+    type: DrawMulti
+    drawers: [
+        {
+            type: DrawRegion
+            suffix: -bottom
+        }
+        DrawDefault
+        {
+            type: DrawGlowRegion
+            suffix: -glow
+            blending: normal
+            color: ffffff
+            alpha: 1
+            glowIntensity: 0
+        }
+    ]
+}

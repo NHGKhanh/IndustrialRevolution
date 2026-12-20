@@ -1,0 +1,6 @@
+type: Item
+name: Missile
+description: A missile used for long-range attacks. 
+explosiveness: 1.5
+flammability: 0.5
+research: he-ammo

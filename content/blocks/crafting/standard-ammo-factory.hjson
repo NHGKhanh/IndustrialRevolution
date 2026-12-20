@@ -1,0 +1,64 @@
+type: GenericCrafter
+name: Standard Ammunition Factory
+description: Manufactures standard ammunition from copper, lead and blast compound.
+
+category: crafting
+size: 3
+health: 750
+
+requirements: [
+    copper/90
+    lead/40
+    graphite/30
+]
+
+hasPower: true
+hasItems: true
+
+itemCapacity: 20
+buildTime: 480
+craftTime: 75
+
+consumes: {
+    power: 5
+    items: [
+        copper/1
+        lead/1
+        
+    ]
+}
+
+outputItems: [
+    standard-ammo/5
+]
+
+
+research: {
+    parent: steel-smelter
+    requirements: [
+        copper/2500
+        lead/2000
+        iron/2000
+        steel/2000
+    ]
+}
+
+drawer: {
+    type: DrawMulti
+    drawers: [
+        {
+            type: DrawRegion
+            suffix: -bottom
+        }
+        DrawDefault
+        {
+            type: DrawGlowRegion
+            suffix: -glow
+            color: FFB347
+            alpha: 1
+            glowIntensity: 1.2
+            glowScale: 6
+        }
+    ]
+}
+

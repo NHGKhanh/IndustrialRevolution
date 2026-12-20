@@ -1,0 +1,7 @@
+type: OreBlock
+name: Iron Ore
+itemDrop: iron
+oreDefault: true
+oreScale: 25
+oreThreshold: 0.84
+variants: 3

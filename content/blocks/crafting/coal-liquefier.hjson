@@ -1,0 +1,68 @@
+type: GenericCrafter
+name: Coal Liquefier
+description: Converts coal and water into oil through industrial liquefaction.
+
+category: crafting
+
+size: 3
+health: 380
+buildTime: 540
+
+requirements: [
+    copper/150
+    lead/115
+    graphite/175
+    thorium/115
+    silicon/75
+    steel/90
+]
+
+hasPower: true
+hasItems: true
+hasLiquids: true
+
+itemCapacity: 10
+liquidCapacity: 240
+
+craftTime: 60
+
+consumes: {
+    power: 4
+    items: [
+        coal/5
+    ]
+    liquid: water/0.25
+}
+
+outputLiquids: [
+    oil/0.29999999
+]
+
+research: {
+    parent: oil-extractor
+    requirements: [
+        copper/6500
+        lead/4875
+        graphite/7750
+        thorium/4875
+        silicon/3000
+        steel/2500
+    ]
+}
+
+drawer: {
+    type: DrawMulti
+    drawers: [
+        {
+            type: DrawRegion
+            suffix: -bottom
+        }
+        {
+            type: DrawLiquidRegion
+            suffix: -liquid
+            drawLiquid: oil
+            alpha: 1
+        }
+        DrawDefault
+    ]
+}

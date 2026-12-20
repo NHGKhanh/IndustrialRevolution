@@ -1,0 +1,67 @@
+type: GenericCrafter
+name: APCR Ammunition Factory
+description: Manufactures armor-piercing composite rigid ammunition.
+
+category: crafting
+size: 3
+health: 750
+
+requirements: [
+    copper/120
+    lead/90
+    graphite/60
+    silicon/30
+]
+
+hasPower: true
+hasItems: true
+
+itemCapacity: 20
+buildTime: 480
+craftTime: 75
+
+
+consumes: {
+    power: 5
+    items: [
+        copper/1
+        lead/1
+        
+        titanferro/1
+    ]
+}
+
+outputItems: [
+    apcr-ammo/5
+]
+
+
+research: {
+    parent: he-ammo-factory   
+    requirements: [
+        copper/10000
+        lead/8500
+        iron/6000
+        steel/6000
+        titanium/5000
+    ]
+}
+
+drawer: {
+    type: DrawMulti
+    drawers: [
+        {
+            type: DrawRegion
+            suffix: -bottom
+        }
+        DrawDefault
+        {
+            type: DrawGlowRegion
+            suffix: -glow
+            color: FFB347
+            alpha: 1
+            glowIntensity: 1.2
+            glowScale: 6
+        }
+    ]
+}

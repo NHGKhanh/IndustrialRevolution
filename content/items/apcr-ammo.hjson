@@ -1,0 +1,7 @@
+type: Item
+name: APCR Ammo
+description: Armor-piercing composite rigid ammunition designed to penetrate heavy armor.
+
+cost: 1
+healthScaling: 1
+research: he-ammo

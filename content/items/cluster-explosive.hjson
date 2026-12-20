@@ -1,0 +1,12 @@
+type: item
+name: Cluster Explosive
+description: An advanced explosive material used in high-explosive ammunition.
+
+color: FF7138
+hardness: 3
+
+explosiveness: 3.8
+flammability: 1.85
+radioactivity: 0
+charge: 0
+research: blast-compound

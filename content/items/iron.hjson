@@ -1,0 +1,5 @@
+name: Iron
+description: Unprocessed iron ore. Used as a raw material for heavy industry.
+color: "8b8580"
+hardness: 2
+research: copper

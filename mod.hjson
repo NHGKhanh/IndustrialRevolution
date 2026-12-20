@@ -1,0 +1,8 @@
+name: industrial-revolution
+displayName: Industrial Revolution
+author: NHGK
+description: A heavy industrial and mechanical expansion for Serpulo.
+version: "1.0"
+minGameVersion: 160
+java: true
+main: "industrial.revolution.main.IndustrialRevolution"

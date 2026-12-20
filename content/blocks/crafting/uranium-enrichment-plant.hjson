@@ -1,0 +1,64 @@
+
+type: GenericCrafter
+name: Uranium Enrichment Plant
+description: Enriches depleted uranium using high energy and cryofluid.
+
+category: crafting
+size: 4
+health: 1200
+
+requirements: [
+    titanium/200
+    thorium/180
+    silicon/200
+    metaglass/120
+    steel/200
+    titanferro/100
+]
+
+hasPower: true
+hasItems: true
+hasLiquids: true
+
+itemCapacity: 30
+liquidCapacity: 60
+
+buildTime: 600
+craftTime: 180
+
+consumes: {
+    power: 9.166667
+    items: [
+        uranium/5
+    ]
+    liquid: cryofluid/6
+}
+
+outputItem: enriched-uranium/2
+
+research: {
+    parent: phase-weaver
+    requirements: [
+        copper/15000
+        lead/20000
+        iron/25000
+        steel/15000
+        silicon/20000
+        titanium/15000
+        thorium/15000
+        uranium/5000
+    ]
+}
+drawer: {
+    type: DrawMulti
+    drawers: [
+        DrawDefault
+        {
+            type: DrawGlowRegion
+            suffix: -glow
+            color: ffffff
+            alpha: 1
+            glowIntensity: 0
+        }
+    ]
+}

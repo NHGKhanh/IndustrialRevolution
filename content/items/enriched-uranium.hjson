@@ -1,0 +1,5 @@
+name: Enriched Uranium
+description: Uranium enriched in fissile isotopes, used as nuclear reactor fuel.
+color: B8D957
+radioactivity: 1.5
+research: uranium

@@ -1,0 +1,5 @@
+name: Depleted Uranium
+description: Uranium depleted in U-235. Its high density makes it suitable for armor-piercing ammunition.
+color: 7FAE45
+hardness: 4
+research: thorium

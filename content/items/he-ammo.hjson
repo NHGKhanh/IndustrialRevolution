@@ -1,0 +1,7 @@
+type: Item
+name: HE Ammo
+description: High-explosive ammunition designed to deal explosive damage.
+
+cost: 1
+healthScaling: 1
+research: standard-ammo

@@ -1,0 +1,19 @@
+type: Wall
+name: Large Steel Wall
+description: A large wall made of reinforced steel.
+
+category: defense
+size: 2
+health: 1500
+armor: 5
+chanceDeflect: 2
+flashHit: true
+requirements: [
+    steel/24
+]
+research: {
+    parent: copper-wall-large
+    requirements: [
+        steel/200
+    ]
+}

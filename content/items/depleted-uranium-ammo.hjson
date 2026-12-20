@@ -1,0 +1,7 @@
+type: Item
+name: Depleted Uranium Ammo
+description: Small-caliber ammunition made from depleted uranium.
+
+color: A6A65A
+radioactivity: 0.1
+research: apcr-ammo

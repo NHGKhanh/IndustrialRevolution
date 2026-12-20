@@ -1,0 +1,21 @@
+type: Wall
+name: Large Titanferro Wall
+description: A massive wall made from dense titanferro.
+
+category: defense
+size: 2
+health: 3000
+armor: 18
+chanceDeflect: 10
+flashHit: true
+
+requirements: [
+    titanferro/24
+]
+
+research: {
+    parent: titanium-wall-large
+    requirements: [
+        titanferro/700
+    ]
+}

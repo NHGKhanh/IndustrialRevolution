@@ -1,0 +1,9 @@
+name: Titanferro
+description: A high-strength alloy manufactured from steel and titanium.
+color: 8C9BA8
+flammability: 0
+explosiveness: 0
+radioactivity: 0
+charge: 0
+hardness: 4
+research: steel
